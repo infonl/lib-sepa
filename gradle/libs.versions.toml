@@ -4,7 +4,7 @@
 #
 
 [versions]
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 kotlin = "2.4.21"
 jaxb-impl = "4.0.9"
 xjc = "1.9.1"
